@@ -138,3 +138,6 @@ aside .call{grid-template-columns:1fr;margin-top:0}
 @media(max-width:600px){.nums{grid-template-columns:repeat(2,minmax(0,1fr))}.nums .card{padding:18px}.nums .card b{font-size:28px}.nums .card span{font-size:14px}}
 @media(max-width:600px){.hero{padding-top:32px}.hero-art{width:44vw}.cta .btn{width:100%}}
 @media(max-width:480px){.hdr-in{flex-wrap:wrap}.logo b{font-size:15.5px}.hdr .btn-dk{margin-left:0}}
+.logo img{height:50px;width:auto}
+@media(max-width:480px){.logo img{height:38px}}
+.flogo{height:52px;width:auto;margin-bottom:10px;opacity:.95}
