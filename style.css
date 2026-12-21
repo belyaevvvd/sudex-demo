@@ -141,3 +141,11 @@ aside .call{grid-template-columns:1fr;margin-top:0}
 .logo img{height:40px;width:auto}
 @media(max-width:480px){.logo img{height:32px}}
 .flogo{height:44px;width:auto;margin-bottom:10px;opacity:.95}
+.hdr-addr{display:none;align-items:center;gap:10px;margin-left:8px;padding-left:18px;border-left:1px solid var(--line);text-decoration:none;font-size:14px;font-weight:600;line-height:1.25;white-space:nowrap}
+.hdr-addr small{display:block;font-weight:400;color:var(--ink3);font-size:12.5px}
+.hdr-addr svg{width:30px;height:30px;padding:6px;border-radius:9px;background:var(--soft);fill:none;stroke:var(--acc);stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round;flex:none}
+.hdr-addr:hover span{color:var(--acc)}
+@media(min-width:1180px){.hdr-addr{display:flex}.logo{flex:none}.hdr-addr{flex:none}.nav{margin-left:auto}}
+.hdr .btn-dk{flex:none}
+@media(min-width:1180px){.hdr{max-width:1250px}.hdr-in{gap:12px}}
+@media(min-width:1180px) and (max-width:1299px){.hdr-addr{display:none}}
